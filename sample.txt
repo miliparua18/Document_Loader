@@ -1,0 +1,21 @@
+Artificial Intelligence (AI)
+
+Artificial Intelligence is a branch of computer science that focuses on building smart machines that can perform tasks that typically require human intelligence.
+
+Examples of AI:
+- Chatbots
+- Recommendation systems
+- Self-driving cars
+
+Machine Learning (ML) is a subset of AI that allows systems to learn from data.
+
+Deep Learning is a further subset of ML that uses neural networks.
+
+Applications:
+- Healthcare
+- Finance
+- Education
+- Robotics
+
+Conclusion:
+AI is transforming the world by automating tasks and improving decision-making.
